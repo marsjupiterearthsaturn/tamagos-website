@@ -302,6 +302,7 @@ main > section:nth-of-type(2) > div > div:first-child p {
   transition: transform 0.4s ease;
 }
 
+
 .section-label {
   display: block;
   font-size: 0.75rem;
@@ -331,6 +332,7 @@ main > section:nth-of-type(2) > div > div:first-child p {
   background-color: var(--off-white);
 }
 
+
 .about-content {
   max-width: 40rem;
   margin-left: 1.1rem;
@@ -349,6 +351,28 @@ main > section:nth-of-type(2) > div > div:first-child p {
 .about-content p:last-of-type {
   margin-bottom: 1.75rem;
   margin-left: 1.2rem;
+}
+
+
+
+.about-image {
+  flex: 1;
+  max-width: 480px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  border-radius: 5px;
+  margin-left: 727px;
+  padding-bottom: 100px;
+}
+
+.about-image img:hover {
+  transform: scale(1.03);
+  transition: transform 0.4s ease;
 }
 
 .services {

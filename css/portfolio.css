@@ -132,7 +132,8 @@ header > div > a:hover {
 
 .gallery {
     margin-top: 110px;
-    padding: 20px 40px;
+    padding: 40px 40px;
+    margin-left: 80px;
 }
 
 .gallery p {
@@ -150,8 +151,9 @@ header > div > a:hover {
 }
 
 .gallery img:hover {
-    transform: scale(1.03);
-    opacity: 0.92;
+    transform: scale(1.30);
+    border-radius: 10px;
+    border: 1px solid var(--coffee);
 }
 
 
