@@ -27,6 +27,8 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  margin-left: 20px;
+  margin-right: 20px;
 }
 
 body {
@@ -330,10 +332,14 @@ main > section:nth-of-type(2) > div > div:first-child p {
 
 .about {
   background-color: var(--off-white);
+  display: flex;
+  align-items: center;     
+  justify-content: space-between;
+  gap: 3rem;
 }
 
-
 .about-content {
+  flex: 1;
   max-width: 40rem;
   margin-left: 1.1rem;
 }
@@ -350,50 +356,73 @@ main > section:nth-of-type(2) > div > div:first-child p {
 
 .about-content p:last-of-type {
   margin-bottom: 1.75rem;
-  margin-left: 1.2rem;
 }
-
-
 
 .about-image {
   flex: 1;
   max-width: 480px;
+  margin-right: 55px;
 }
 
 .about-image img {
+  display: block;
   width: 100%;
   height: auto;
   object-fit: cover;
   aspect-ratio: 16 / 9;
   border-radius: 5px;
-  margin-left: 727px;
-  padding-bottom: 100px;
+  
 }
 
 .about-image img:hover {
   transform: scale(1.03);
+  opacity: 0.8;
   transition: transform 0.4s ease;
-}
-
-.services {
-  background-color: var(--white);
 }
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 2fr);
+  grid-template-columns: repeat(3, 1fr);   
   gap: 1.75rem;
 }
 
 .service-card {
-  padding: 2.25rem 1.75rem;
-  border: 1px solid var(--light-gray);
   background-color: var(--off-white);
-  transition: border-color var(--transition);
+  border: 1px solid var(--light-gray);
+  border-radius: 10px;           
+  overflow: hidden;              
+  transition: border-color var(--transition), transform 0.3s ease;
+  padding: 0;                   
 }
 
 .service-card:hover {
   border-color: var(--coffee);
+  transform: translateY(-4px);
+}
+
+/* Image part */
+.service-image {
+  width: 100%;
+  height: 220px;                 
+  overflow: hidden;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.06);        
+}
+
+/* Text content */
+.service-content {
+  padding: 1.75rem;
 }
 
 .service-card h3 {
@@ -572,5 +601,3 @@ main > section:nth-of-type(2) > div > div:first-child p {
   width: 100%;
   margin-top: 0.4rem;
 }
-
-
